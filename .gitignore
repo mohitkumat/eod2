@@ -138,6 +138,7 @@ nseDelivery
 nseIndices
 nsePRZip
 nse_cookies.pkl
+cookies.txt
 src/defs/user.json
 src/data/*
 !src/data/sectors.csv
